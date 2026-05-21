@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Princess Lanka Trading & Hospitality Service – Trusted Trading & Hospitality Solutions in Qatar. Premium services including Hospitality, Trading, Cleaning, Manpower Supply, Facility Management, and Delivery." />
+  <meta name="keywords" content="Princess Lanka, Trading Qatar, Hospitality Qatar, Cleaning Services Qatar, Manpower Supply Qatar, Facility Management" />
+  <meta name="author" content="Princess Lanka Trading & Hospitality Service" />
+  <title>Princess Lanka Trading & Hospitality Service | Qatar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ===== LOADING SCREEN ===== -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">PL</div>
+      <div class="loader-bar"><div class="loader-fill"></div></div>
+      <p class="loader-text">Princess Lanka</p>
+    </div>
+  </div>
+
+  <!-- ===== PARTICLES ===== -->
+  <canvas id="particles-canvas"></canvas>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo">
+        <span class="logo-icon">PL</span>
+        <span class="logo-text">Princess Lanka</span>
+      </a>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#gallery" class="nav-link">Gallery</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger" id="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <section id="home" class="hero">
+    <div class="hero-slides">
+      <div class="slide slide-1 active"></div>
+      <div class="slide slide-2"></div>
+      <div class="slide slide-3"></div>
+    </div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Qatar's Premium Business Partner</div>
+      <h1 class="hero-title">
+        <span class="line">Princess Lanka</span>
+        <span class="line accent">Trading &amp;</span>
+        <span class="line">Hospitality Service</span>
+      </h1>
+      <p class="hero-subtitle" id="typingText"></p>
+      <div class="hero-btns">
+        <a href="#contact" class="btn btn-gold">
+          <span>Contact Us</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="https://wa.me/97470681469" target="_blank" class="btn btn-whatsapp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.116 1.529 5.847L.057 23.854l6.196-1.624A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.184-1.357l-.372-.22-3.854 1.011 1.029-3.76-.242-.386A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+          <span>WhatsApp Now</span>
+        </a>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-indicator"></div>
+        <span>Scroll Down</span>
+      </div>
+    </div>
+    <div class="slide-dots">
+      <span class="dot active" data-slide="0"></span>
+      <span class="dot" data-slide="1"></span>
+      <span class="dot" data-slide="2"></span>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about" class="about">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Who We Are</span>
+        <h2 class="section-title">About Princess Lanka</h2>
+        <div class="gold-line"></div>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual reveal">
+          <div class="about-img-wrap">
+            <img src="https://images.unsplash.com/photo-1560179707-f14e90ef3623?w=700&q=80" alt="Qatar Business" loading="lazy" />
+            <div class="img-badge">
+              <span class="badge-num">10+</span>
+              <span class="badge-label">Years in Qatar</span>
+            </div>
+          </div>
+          <div class="about-img-secondary">
+            <img src="https://images.unsplash.com/photo-1486325212027-8081e485255e?w=400&q=80" alt="Hospitality" loading="lazy" />
+          </div>
+        </div>
+        <div class="about-content reveal">
+          <h3>Trusted Business Solutions<br /><em>in the Heart of Qatar</em></h3>
+          <p>Princess Lanka Trading &amp; Hospitality Service is a premier multi-service company headquartered in Qatar. We deliver world-class trading, hospitality, and facility solutions to businesses, hotels, and institutions across the Gulf region.</p>
+          <p>With a team of dedicated professionals, we bring Sri Lankan excellence and Qatari ambition together — creating seamless services that exceed expectations and build lasting partnerships.</p>
+          <div class="about-features">
+            <div class="feature-item">
+              <div class="feature-icon">✦</div>
+              <span>ISO-Compliant Operations</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✦</div>
+              <span>Qatar-Licensed Business Entity</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✦</div>
+              <span>24/7 Client Support</span>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">✦</div>
+              <span>Multilingual Professional Team</span>
+            </div>
+          </div>
+          <a href="#contact" class="btn btn-gold mt-2">Get In Touch</a>
+        </div>
+      </div>
+
+      <!-- COUNTERS -->
+      <div class="counters reveal">
+        <div class="counter-card">
+          <div class="counter-num" data-target="500">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Happy Clients</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-num" data-target="850">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Projects Completed</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-num" data-target="10">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Years Experience</div>
+        </div>
+        <div class="counter-card">
+          <div class="counter-num" data-target="50">0</div>
+          <div class="counter-plus">+</div>
+          <div class="counter-label">Team Members</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SERVICES ===== -->
+  <section id="services" class="services">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">What We Do</span>
+        <h2 class="section-title">Our Premium Services</h2>
+        <div class="gold-line"></div>
+        <p class="section-desc">Delivering excellence across every sector with uncompromising quality and professionalism</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="service-card reveal" style="--delay: 0s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M32 8C18.745 8 8 18.745 8 32s10.745 24 24 24 24-10.745 24-24S45.255 8 32 8zm0 4c11.046 0 20 8.954 20 20s-8.954 20-20 20S12 43.046 12 32s8.954-20 20-20z" fill="currentColor" opacity=".3"/><path d="M32 20a4 4 0 100 8 4 4 0 000-8zm-8 16c0-4.418 3.582-8 8-8s8 3.582 8 8H24z" fill="currentColor"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Hospitality Services</h3>
+          <p>Premium hotel management, guest relations, event catering, and luxury hospitality staffing for Qatar's leading establishments.</p>
+          <ul class="service-list">
+            <li>Hotel Staff Management</li>
+            <li>Event Catering &amp; Setup</li>
+            <li>Guest Relations &amp; Protocol</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+        <div class="service-card reveal" style="--delay: .1s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M16 16h32v32H16z" fill="currentColor" opacity=".2"/><path d="M12 12h8v8h-8zM44 12h8v8h-8zM12 44h8v8h-8zM44 44h8v8h-8zM32 20v24M20 32h24" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Trading Services</h3>
+          <p>Import &amp; export solutions, commodity trading, and procurement services bridging Qatar with global markets effectively.</p>
+          <ul class="service-list">
+            <li>Import &amp; Export Management</li>
+            <li>Commodity Procurement</li>
+            <li>Supply Chain Solutions</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+        <div class="service-card reveal" style="--delay: .2s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M20 44c0-6.627 5.373-12 12-12s12 5.373 12 12" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="24" r="8" stroke="currentColor" stroke-width="2.5"/><path d="M10 56c0-8.837 9.85-16 22-16s22 7.163 22 16" stroke="currentColor" stroke-width="2" opacity=".4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Cleaning Services</h3>
+          <p>Commercial and residential deep-cleaning with eco-friendly products. Scheduled and one-off contracts available throughout Qatar.</p>
+          <ul class="service-list">
+            <li>Commercial Deep Cleaning</li>
+            <li>Post-Construction Clean-up</li>
+            <li>Regular Maintenance Cleaning</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+        <div class="service-card reveal" style="--delay: .3s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><rect x="10" y="28" width="44" height="28" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M20 28V20a12 12 0 0124 0v8" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="32" cy="42" r="4" fill="currentColor"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Manpower Supply</h3>
+          <p>Skilled, semi-skilled, and unskilled workforce solutions. We source, vet, and deploy talent across Qatar's industries.</p>
+          <ul class="service-list">
+            <li>Skilled Labour Recruitment</li>
+            <li>Temporary &amp; Contract Staffing</li>
+            <li>Worker Visa Processing</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+        <div class="service-card reveal" style="--delay: .4s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><path d="M8 32L32 8l24 24v24H8V32z" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><rect x="24" y="38" width="16" height="18" rx="2" stroke="currentColor" stroke-width="2"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Facility Management</h3>
+          <p>End-to-end building and facility management — maintenance, security coordination, utilities, and asset management in Qatar.</p>
+          <ul class="service-list">
+            <li>Building Maintenance</li>
+            <li>Security Coordination</li>
+            <li>Utilities &amp; Asset Management</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+        <div class="service-card reveal" style="--delay: .5s">
+          <div class="card-icon">
+            <svg viewBox="0 0 64 64" fill="none"><rect x="6" y="28" width="32" height="22" rx="3" stroke="currentColor" stroke-width="2.5"/><path d="M38 36h12a4 4 0 014 4v4a4 4 0 01-4 4H38" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/><circle cx="16" cy="54" r="4" stroke="currentColor" stroke-width="2"/><circle cx="44" cy="54" r="4" stroke="currentColor" stroke-width="2"/><path d="M18 28V20a14 14 0 0128 0v8" stroke="currentColor" stroke-width="2" opacity=".4" stroke-linecap="round"/></svg>
+          </div>
+          <div class="card-glow"></div>
+          <h3>Delivery &amp; Support</h3>
+          <p>Reliable last-mile delivery, logistics support, and on-demand business services for companies operating across Qatar.</p>
+          <ul class="service-list">
+            <li>Same-Day Delivery</li>
+            <li>Business Logistics Support</li>
+            <li>On-Demand Courier Services</li>
+          </ul>
+          <div class="card-corner">✦</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== GALLERY ===== -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Our World</span>
+        <h2 class="section-title">Gallery</h2>
+        <div class="gold-line"></div>
+        <p class="section-desc">A visual journey through our operations, partnerships, and beautiful Qatar</p>
+      </div>
+      <div class="gallery-grid">
+        <div class="gallery-item reveal large" data-src="https://images.unsplash.com/photo-1546900703-cf06143d1239?w=1200&q=85">
+          <img src="https://images.unsplash.com/photo-1546900703-cf06143d1239?w=800&q=80" alt="Qatar Skyline" loading="lazy" />
+          <div class="gallery-overlay"><span>Qatar Skyline</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1551632436-cbf8dd35adfa?w=600&q=80" alt="Hospitality" loading="lazy" />
+          <div class="gallery-overlay"><span>Hospitality Excellence</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Business Office" loading="lazy" />
+          <div class="gallery-overlay"><span>Corporate Office</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1590073242678-70ee3fc28f8e?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1590073242678-70ee3fc28f8e?w=600&q=80" alt="Doha Architecture" loading="lazy" />
+          <div class="gallery-overlay"><span>Doha Architecture</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?w=600&q=80" alt="Luxury Hotel" loading="lazy" />
+          <div class="gallery-overlay"><span>Luxury Hospitality</span></div>
+        </div>
+        <div class="gallery-item reveal large" data-src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=85">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80" alt="Gulf Sunset" loading="lazy" />
+          <div class="gallery-overlay"><span>Gulf Horizon</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&q=80" alt="Team Meeting" loading="lazy" />
+          <div class="gallery-overlay"><span>Professional Team</span></div>
+        </div>
+        <div class="gallery-item reveal" data-src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=900&q=85">
+          <img src="https://images.unsplash.com/photo-1578683010236-d716f9a3f461?w=600&q=80" alt="Hotel Interior" loading="lazy" />
+          <div class="gallery-overlay"><span>Hotel Interior</span></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- LIGHTBOX -->
+    <div id="lightbox" class="lightbox">
+      <div class="lightbox-bg"></div>
+      <button class="lb-close">&times;</button>
+      <button class="lb-prev">&#8249;</button>
+      <button class="lb-next">&#8250;</button>
+      <div class="lb-img-wrap">
+        <img id="lb-img" src="" alt="" />
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="section-tag">Reach Us</span>
+        <h2 class="section-title">Contact Us</h2>
+        <div class="gold-line"></div>
+        <p class="section-desc">We're here to help with any inquiry. Reach out and let's build something great together.</p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal">
+          <div class="contact-card">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Location</h4>
+              <p>Qatar, Middle East</p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.88 9.5 19.79 19.79 0 01.8 4.74 2 2 0 012.8 2.56l3-.05a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.1a16 16 0 006.02 6.02l1.86-1.84a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Phone / WhatsApp</h4>
+              <p><a href="tel:+97470681469">+974 70681469</a></p>
+            </div>
+          </div>
+          <div class="contact-card">
+            <div class="ci-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:princesslanka9@gmail.com">princesslanka9@gmail.com</a></p>
+            </div>
+          </div>
+          <div class="contact-actions">
+            <a href="https://wa.me/97470681469" target="_blank" class="btn btn-whatsapp full">
+              <svg viewBox="0 0 24 24" fill="currentColor" width="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.116 1.529 5.847L.057 23.854l6.196-1.624A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.184-1.357l-.372-.22-3.854 1.011 1.029-3.76-.242-.386A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+              Chat on WhatsApp
+            </a>
+            <a href="mailto:princesslanka9@gmail.com" class="btn btn-email full">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              Send Email
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-form-wrap reveal">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <input type="text" name="name" placeholder=" " required />
+              <label>Your Name</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="email" name="email" placeholder=" " required />
+              <label>Email Address</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <input type="tel" name="phone" placeholder=" " />
+              <label>Phone / WhatsApp</label>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <select name="service">
+                <option value="">Select a Service</option>
+                <option>Hospitality Services</option>
+                <option>Trading Services</option>
+                <option>Cleaning Services</option>
+                <option>Manpower Supply</option>
+                <option>Facility Management</option>
+                <option>Delivery &amp; Support</option>
+              </select>
+              <div class="form-line"></div>
+            </div>
+            <div class="form-group">
+              <textarea name="message" placeholder=" " rows="4" required></textarea>
+              <label>Your Message</label>
+              <div class="form-line"></div>
+            </div>
+            <button type="submit" class="btn btn-gold full">
+              <span>Send Message</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+
+      <!-- MAP -->
+      <div class="map-wrap reveal">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d461937.8274882506!2d50.63784!3d25.354826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c534ffdce87f%3A0x8b09b74f1e38d2ec!2sDoha%2C%20Qatar!5e0!3m2!1sen!2sqa!4v1717087200000"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="Qatar Location Map">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="footer-glow"></div>
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo">
+            <span class="logo-icon">PL</span>
+            <span>Princess Lanka</span>
+          </div>
+          <p>Trusted Trading &amp; Hospitality Solutions in Qatar. Building excellence, one service at a time.</p>
+          <div class="footer-social">
+            <a href="https://wa.me/97470681469" target="_blank" aria-label="WhatsApp" class="social-link wa">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.116 1.529 5.847L.057 23.854l6.196-1.624A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.184-1.357l-.372-.22-3.854 1.011 1.029-3.76-.242-.386A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+            </a>
+            <a href="mailto:princesslanka9@gmail.com" aria-label="Email" class="social-link em">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+            <a href="tel:+97470681469" aria-label="Phone" class="social-link ph">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.88 9.5 19.79 19.79 0 01.8 4.74 2 2 0 012.8 2.56l3-.05a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 10.1a16 16 0 006.02 6.02l1.86-1.84a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="#services">Hospitality</a></li>
+            <li><a href="#services">Trading</a></li>
+            <li><a href="#services">Cleaning</a></li>
+            <li><a href="#services">Manpower Supply</a></li>
+            <li><a href="#services">Facility Management</a></li>
+            <li><a href="#services">Delivery &amp; Support</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="tel:+97470681469">+974 70681469</a></li>
+            <li><a href="mailto:princesslanka9@gmail.com">princesslanka9@gmail.com</a></li>
+            <li>Doha, Qatar</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Princess Lanka Trading &amp; Hospitality Service. All Rights Reserved.</p>
+        <p>Designed with ✦ for Qatar</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP -->
+  <a href="https://wa.me/97470681469" target="_blank" class="float-wa" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.123.555 4.116 1.529 5.847L.057 23.854l6.196-1.624A11.932 11.932 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.652-.493-5.184-1.357l-.372-.22-3.854 1.011 1.029-3.76-.242-.386A9.96 9.96 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
+    <span class="float-tooltip">Chat on WhatsApp</span>
+  </a>
+
+  <!-- FLOATING EMAIL -->
+  <a href="mailto:princesslanka9@gmail.com" class="float-email" aria-label="Email">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+    <span class="float-tooltip">Send Email</span>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
